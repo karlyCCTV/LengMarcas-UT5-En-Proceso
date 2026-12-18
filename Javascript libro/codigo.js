@@ -78,3 +78,51 @@ if(dni >99999999 || dni < 0) {
     }
 }
 */
+
+//Ejercicio 7
+/*
+let num = prompt("Introduce un numero");
+let count = num;
+for(let i = num-1;i>0;i--) {
+    count*=i;
+}
+alert(count);
+*/
+
+//Ejercicio 8
+/*
+function paridad(num) {
+    if (num%2==0) {
+        return "Par";
+    } else {
+        return "Impar";
+    }
+}
+
+alert(paridad(3));
+*/
+
+//Ejercicio 9
+/*
+function stringInfo(str) {
+    if(str.toLowerCase() == str) {
+        return "Solo minusculas";
+    } else if (str.toUpperCase() == str) {
+        return "Solo mayusculas";
+    } else {
+        return "Mixto";
+    }
+}
+
+alert(stringInfo("ding"));
+*/
+//Ejercicio 10
+function palindrome(str) {
+    let ln = str.length;
+    if(ln%1==0) {
+        let finalstr = str.substring(ln/2);
+        alert(finalstr);
+    }
+}
+
+palindrome("diid")
